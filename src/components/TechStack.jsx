@@ -1,6 +1,6 @@
 const CATEGORIES = [
   { name: 'Backend', items: ['Python', 'Java', 'FastAPI', 'Spring Boot'] },
-  { name: 'Data', items: ['MySQL', 'Redis', 'RabbitMQ'] },
+  { name: 'Data', items: ['MySQL', 'Redis', 'Amazon SQS'] },
   { name: 'AI', items: ['RAG', 'LangChain', 'Chroma', 'Whisper'] },
   { name: 'Streaming', items: ['WebRTC', 'SSE', 'MediaMTX'] },
   { name: 'Infra', items: ['AWS', 'Docker', 'GitHub Actions'] },
